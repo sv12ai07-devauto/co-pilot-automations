@@ -1,0 +1,10 @@
+{
+  "title": "Database Outage",
+  "description": "The database was unavailable for 2 hours.",
+  "startTime": "2023-10-01T10:00:00Z",
+  "endTime": "2023-10-01T12:00:00Z",
+  "impact": "Affected 50% of users.",
+  "affectedSystems": ["Database", "API"],
+  "rootCause": "Disk failure",
+  "actionItems": ["Implement backup disks", "Add monitoring"]
+}

@@ -1,0 +1,23 @@
+Project kickoff meeting - sprint planning and deliverables.
+
+Attendees: Alice (Product), Bob (Engineering), Carol (QA), Daniel (Design), Emily (Operations).
+
+Discussion:
+- Alice reviewed the roadmap for Q2 and clarified priorities for the client dashboard, mobile onboarding, and billing workflows.
+- Bob confirmed the backend timeline, noting that the API contract needs final approval before Wednesday.
+- Carol raised concerns about regression test coverage for the new billing flow and asked for test cases by end of week.
+- Daniel shared UI mockups for dashboard widgets and requested feedback from Alice and Bob by Tuesday.
+- Emily outlined deployment requirements and emphasized that staging should mirror production for the rollout.
+
+Decisions:
+- Proceed with the dashboard and billing flow in sprint 12.
+- Delay the mobile onboarding enhancements until the following sprint.
+- Use the existing analytics integration for initial release.
+
+Action Items:
+1. Alice to send the updated roadmap and feature priorities to the team by Monday.
+2. Bob to finalize and share the API contract draft with stakeholders by Wednesday.
+3. Carol to prepare regression test plans for billing workflows and circulate them by Friday.
+4. Daniel to gather UI feedback from Alice and Bob and update the mockups by Tuesday.
+5. Emily to set up a new staging environment that matches production and confirm completion by Thursday.
+6. Team to review deployment checklist and identify any missing compliance steps on the next sync.
